@@ -1,0 +1,13 @@
+:root{color-scheme:light dark;--bg:#f4f6f8;--card:#fff;--fg:#17212b;--acc:#1f6fb2}
+@media(prefers-color-scheme:dark){:root{--bg:#10161c;--card:#1b242d;--fg:#e8eef3;--acc:#6db3f2}}
+body{margin:0;font:17px/1.45 -apple-system,system-ui,sans-serif;background:var(--bg);color:var(--fg)}
+main{max-width:720px;margin:auto;padding:calc(12px + env(safe-area-inset-top)) 12px 110px}
+.c{background:var(--card);border-radius:12px;padding:12px;margin:10px 0}
+button,select,input,textarea{font:inherit;min-height:44px;border-radius:10px;border:1px solid #8886;background:var(--card);color:var(--fg);padding:6px 10px;margin:3px 0;max-width:100%}
+input,textarea{width:100%;box-sizing:border-box}button.on{background:var(--acc);color:var(--card)}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;border:0;font-size:13px;border-radius:0;margin:0}progress{width:100%}small{opacity:.75}
+.sw{display:block;text-align:right}.sw input{width:auto;min-height:0}.opt{display:block;width:100%;text-align:left}
+textarea#rough{font-family:ui-monospace,monospace;font-size:16px}
+body.lap main{max-width:1100px}body.lap .split{display:grid;grid-template-columns:3fr 2fr;gap:16px}
+body.phone main{max-width:393px}body.phone button,body.phone select{min-height:48px}body.phone nav button{font-size:12px;padding:4px 0}
